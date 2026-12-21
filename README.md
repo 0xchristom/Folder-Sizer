@@ -2,18 +2,18 @@
   <img src="assets/windows.svg" alt="Windows x64" width="154">
 </p>
 
-<h1 align="center">Folder Sizer</h1>
+<h1 align="center">Size Shelf</h1>
 
 <p align="center">See which folders take up the most space as you browse File Explorer.</p>
 
 <p align="center">
-  <strong><a href="https://github.com/0xchristom/Folder-Sizer/releases/latest">Download for Windows</a></strong> ·
+  <strong><a href="https://github.com/0xchristom/Size-Shelf/releases/latest">Download for Windows</a></strong> ·
   <a href="#refresh-policy">Refresh policy</a> ·
   <a href="#build-from-source">Build from source</a> ·
   <a href="LICENSE">MIT license</a>
 </p>
 
-Folder Sizer is a native Rust utility for Windows. The installer, Start menu entry and tray icon use the name **SizeShelf**. Open a local folder and a compact window lists its contents by size. SizeShelf saves directory totals in SQLite, so you can return to a folder days later and read the previous results without waiting for another scan.
+Size Shelf is a native Rust utility for Windows. The installer, Start menu entry and tray icon use the name **SizeShelf**. Open a local folder and a compact window lists its contents by size. SizeShelf saves directory totals in SQLite, so you can return to a folder days later and read the previous results without waiting for another scan.
 
 <p align="center">
   <img src="assets/screenshots/popup.png" width="248" alt="SizeShelf popup with Footage, Exports and Audio sorted by size">
@@ -25,7 +25,7 @@ Folder Sizer is a native Rust utility for Windows. The installer, Start menu ent
 
 ## Getting started
 
-1. Download the **setup.exe** asset from the [latest release](https://github.com/0xchristom/Folder-Sizer/releases/latest). Run it under your regular Windows account. The installer is unsigned.
+1. Download the **setup.exe** asset from the [latest release](https://github.com/0xchristom/Size-Shelf/releases/latest). Run it under your regular Windows account. The installer is unsigned.
 2. Open a small local folder in File Explorer. The popup follows the active window automatically. Click **Size** or **Name** to change the sort order. Drag a window edge to resize it.
 3. Press **F5** with the popup focused for an immediate measurement. To change the refresh interval, click the tray icon or open **SizeShelf** from Start.
 4. Right-click the tray icon to switch display modes, refresh the last Explorer window, change startup behavior or exit.
