@@ -1,0 +1,8 @@
+/target/
+*.pdb
+*.db
+*.db-*
+/dist/
+.vs/
+.vscode/
+.test-fixtures/
